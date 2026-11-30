@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this archived manuscript edition."
+title: "Finite mass sheets and distance rescaling in wave-optical gravitational lensing"
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+version: "1.0.1"
+date-released: "2026-11-30"
+url: "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1"
+preferred-citation:
+  type: unpublished
+  title: "Finite mass sheets and distance rescaling in wave-optical gravitational lensing"
+  authors:
+    - family-names: Pirinen
+      given-names: Erno
+  version: "1.0.1"
+  year: 2026
+  url: "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1"

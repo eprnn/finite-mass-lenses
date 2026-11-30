@@ -1,5 +1,13 @@
 # Finite mass sheets and distance rescaling in wave-optical gravitational lensing
 
+<!-- manuscript-edition:start -->
+**Edition v1.0.1.** The first-page AI disclosure notice now aligns with the abstract. The scientific content is unchanged.
+
+[Current PDF](finite-mass-lenses.pdf) · [Editable source](editions/v1.0.1/finite-mass-lenses.tex) · [Reproduction guide](editions/v1.0.1/README.md)
+
+[GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2) · [Earlier edition](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0)
+<!-- manuscript-edition:end -->
+
 Research preprint by Erno Pirinen, dated 30 November 2026. It studies finite-mass redistributions, distance rescaling, and complex waveform comparisons within scalar thin-lens theory.
 
 - [Preprint PDF](finite-mass-lenses.pdf)

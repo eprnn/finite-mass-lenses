@@ -1,0 +1,115 @@
+\subsection{Bounded source offsets}
+\label{sec:bounded-offsets}
+We first prove separation with $y_B$ in a compact set. The same argument
+allows $c$ in a compact subset of $(0,\infty)$ excluding $1/\lambda$.
+Write $G_A(z)=F_A(z)$ and $G_B(z)=\lambda F_B(z/\lambda)$, before
+calibration and delay. The change of variable $t=r^2$ gives
+\begin{equation}
+ G_j(z)=\frac{z}{2\ii}
+ \left\langle\int_0^\infty e^{\ii z\phi(t,\vartheta)}\dd t
+ \right\rangle_\vartheta,\qquad
+ \phi(t,\vartheta)=a t-h_\vartheta\sqrt t+q-H(t),
+\end{equation}
+where brackets denote normalized angular averaging. For A,
+$(a,h_\vartheta,q)=(1/2,y_A\cos\vartheta,y_A^2/2)$ and
+$H(t)=\frac12\log t$. For B the corresponding parameters are
+$(1/(2\lambda),y_B\cos\vartheta/\lambda,y_B^2/(2\lambda))$. In both
+cases $H(1)=0$ and $H'(t)=b(t)/t$ almost everywhere. Here $b=1/2$
+for A and $b(t)=[1+\mu([0,\sqrt t])/\lambda]/2$ for B. Thus $b$ is
+right-continuous and nondecreasing, with $1/2\le b\le B_*$ for
+$B_*=(1+K/\lambda)/2$. In particular $|H(t)|\le B_*|\log t|$.
+The phases are bounded below and grow at least linearly at infinity,
+uniformly over the mass class and bounded offset set. These bounds give
+holomorphy for $\operatorname{Im}z>0$ by domination on compact subsets.
+
+\paragraph{Compensated exterior.}
+Set $D(t,\vartheta)=a-h_\vartheta/(2\sqrt t)-b(t)/t$, the
+right-continuous representative of the radial phase derivative. For
+$S$ sufficiently large, $D\ge a/2$ and $\phi\ge0$ on $t\ge S$,
+uniformly in angle and the admissible parameters. The tail variation
+satisfies
+\[
+ \operatorname{TV}_{[S,\infty)}D
+ \le \frac{|h_\vartheta|}{2\sqrt S}+\frac{2B_*}{S}.
+\]
+The second term follows from the product variation inequality for
+$b(t)/t$. Consequently $D^{-1}$ has variation $O(S^{-1/2})$ and
+$D(S)^{-1}=a^{-1}+O(S^{-1/2})$. Stieltjes integration by parts in the
+upper half-plane yields
+\begin{equation}
+ \frac{z}{2\ii}\int_S^\infty e^{\ii z\phi}\dd t
+ =\frac{e^{\ii z\phi(S,\vartheta)}}{2D(S,\vartheta)}
+   +\frac12\int_{(S,\infty)} e^{\ii z\phi}\,
+       \mathrm{d}\big(D^{-1}\big).
+ \label{eq:bounded-offset-tail}
+\end{equation}
+The boundary value of $D$ is the right limit at $S$. Jumps above $S$,
+including those from atomic rings, are included in the Stieltjes
+measure. The tail phase is nonnegative, so the right-hand side
+extends continuously to $w>0$ by dominated convergence. It also gives
+the real Abel limit. With damping $e^{-\epsilon t}$, replace $D$
+in the integration by parts by $D-\epsilon/(\ii w)$. The reciprocal
+and its derivative as functions of $D$ converge uniformly on the
+range $D\ge a/2$ as $\epsilon\to0^+$. The variation of their reciprocal
+difference is bounded by the sup norm of its derivative times
+$\operatorname{TV}D$. This controls the Stieltjes terms in the limit,
+and the undamped integrand is recovered by dominated convergence
+against the finite variation measure. The finite inner integral
+also has the same upper-half-plane and Abel boundary values.
+
+Thus the exterior is $e^{\ii z\phi(S,\vartheta)}/(2a)+O(S^{-1/2})$,
+uniformly in angle and parameters for $\operatorname{Im}z\ge0$ and
+$z\ne0$. The leading boundary term must be retained in taking the
+large-$S$ limit.
+
+\paragraph{Compactness and delay.}
+Adjoin a point at infinity to the radius space. Measures of mass at
+most $K$ on this compact metric space are weakly sequentially compact.
+At fixed $t>0$, the gauge-fixed potential per unit ring mass at
+$\rho>0$ is
+\[
+ k_t(\rho)=\log_+(\sqrt t/\rho)-\log_+(1/\rho),
+ \qquad \log_+(x)=\max(0,\log x).
+\]
+Its continuous endpoint values are $\frac12\log t$ and $0$ at
+$\rho=0$ and $\rho=\infty$, respectively. A weak limit thus gives
+pointwise phase convergence, with any atom at infinity discarded.
+Offsets also converge along a subsequence. For $0<t<S$, the exponential
+difference on $I$ is bounded by $\min(2,3|\phi_n-\phi|)$, giving
+uniform convergence of the inner term by dominated convergence.
+The compensated boundary term converges uniformly as well. The
+uniform remainder then proves convergence of the full $G_B$ in
+the band sup norm.
+
+For the analytic distinction, put $z=\ii v$ and $u=vt$. The integral
+becomes the angular average of
+\[
+ \frac12\int_0^\infty
+ e^{-au+h_\vartheta\sqrt{vu}-vq+vH(u/v)}\dd u
+ \ \longrightarrow\ \frac{1}{2a}\qquad (v\downarrow0).
+\]
+For fixed $u>0$ the corrections vanish, using $v|\log v|\to0$.
+For $0<v\le1$, $e^{vH(u/v)}$ is bounded by a constant times
+$\max(1,u^{B_*})$, and the bounded angular term can be absorbed
+into $au/2$ and a constant. The resulting integrable majorant
+justifies the limit. Hence $G_A(\ii v)\to1$ and
+$G_B(\ii v)\to\lambda$.
+
+Suppose a sequence satisfies
+$\norm{c_n e^{\ii w\tau_n}G_{B,n}(w)-G_A(w)}\to0$.
+Pass to uniformly convergent undelayed responses and $c_n\to c$.
+Some interior point $w_0$ has $G_A(w_0)\ne0$, since vanishing
+throughout the interior would imply analytic vanishing by Schwarz
+reflection, contradicting the imaginary-frequency limit. If
+$|\tau_n|\to\infty$ on a subsequence, compare $w_0$ and
+$w_0+\pi/|\tau_n|$. Their delay factors are opposite, while the
+difference of the undelayed values tends to zero by uniform
+convergence. The sum of the delayed values would tend to zero
+instead of $2G_A(w_0)$. Thus the delays are bounded, and a further
+subsequence gives an exact band equality at a finite delay $\tau$.
+The holomorphic difference
+$c e^{\ii z\tau}G_B(z)-G_A(z)$ has continuous zero boundary values
+throughout the interior of $I$. Schwarz reflection and the identity
+theorem extend this equality to the open upper half-plane. Letting
+$z=\ii v\to0$ would force $c\lambda=1$, contrary to the calibration
+set. The band infimum is therefore strictly positive.

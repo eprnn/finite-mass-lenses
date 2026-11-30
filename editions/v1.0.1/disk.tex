@@ -1,0 +1,55 @@
+\section{Approximation by expanding finite disks}
+\label{sec:disk}
+
+For disk radius \(R\), take the B potential to be
+\(\lambda\log r+(1-\lambda)q_R(r)\), where
+\[
+ q_R(r)=
+ \begin{cases}
+ r^2/2,&r\le R,\\
+ R^2[1/2+\log(r/R)],&r\ge R .
+ \end{cases}
+\]
+The potential and radial deflection are continuous across the rim. All masses are positive, and the disk adds \((1-\lambda)R^2/\lambda=R^2/2\) reference central masses. Thus every member has finite mass and the sequence has no common finite mass ceiling.
+
+\begin{proposition}
+\label{prop:disk}
+Let \(y_A\in\{0,1/2\}\), \(y_B=\lambda y_A\), and \(R\ge4\). In units of the unlensed A waveform, align B by the single phase \(\exp[\ii w(1-\lambda)y_A^2/2]\), and write \(\Delta_R\) for aligned B minus A. Then
+\[
+ \norm{\Delta_R}
+ \le \frac{1}{R^2(1-R^{-2}-y_A/R)^3}
+ \le \frac{(16/13)^3}{R^2}.
+\]
+\end{proposition}
+
+\begin{proof}
+Put \(Y=y_B/\lambda\), \(t=r^2\), \(T=R^2\), and
+\(\alpha=(1-\lambda)/\lambda\). After including B's source-amplitude factor \(\lambda\), its diffraction prefactor agrees with A's at the same physical frequency. Its interior phase in reference time units is
+\[
+ \frac{r^2}{2}-rY\cos\theta-\log r+\frac{y_B^2}{2\lambda}.
+\]
+It differs from the reference point-lens phase at offset \(Y\) by \((\lambda-1)Y^2/2\). Apply the alignment factor with \(Y\) in place of \(y_A\). Only \(t>T\) contributes to the difference from the point lens at \(Y\), and its additional phase is
+\[
+ g(t)=\frac{\alpha}{2}\bigl[t-T-T\log(t/T)\bigr].
+\]
+In particular \(g(T)=g'(T)=0\). Integrating over the polar angle gives the exterior difference
+\[
+ \frac{w}{2\ii}e^{\ii wY^2/2}
+ \int_T^\infty e^{\ii w(t-\log t)/2}J_0(wY\sqrt t)
+                 \bigl(e^{\ii w g(t)}-1\bigr)\dd t .
+\]
+The integral is interpreted by Abel damping. Rotate its ray to \(t=T+\ii v/w\), \(v\ge0\), with the principal logarithm and square root. In the quadrant of rotation, \(\operatorname{Im}t\ge T\arg t\), hence \(\operatorname{Im}g(t)\ge0\). At fixed positive Abel damping \(e^{-\epsilon t}\) the arc vanishes. Near the real ray the damping supplies exponential decay in arc radius, and away from that ray the Fresnel phase supplies it. Both dominate the Bessel factor's \(\exp[O(\sqrt{|t|})]\) growth. The vertical estimate below allows removal of the Abel factor by dominated convergence.
+
+On the vertical ray, \(\arg t\le v/(wT)\) and
+\(\lvert\operatorname{Im}\sqrt t\rvert\le v/(2wR)\). The angular integral representation of \(J_0\) then bounds the modulus of the reference integrand, before the difference bracket, by \(e^{-av/2}\) with \(a=1-R^{-2}-Y/R\). Since \(\lvert g''(t)\rvert\le\alpha/(2T)\), Taylor's integral formula gives \(\lvert wg(t)\rvert\le\alpha v^2/(4wT)\). The nonnegative imaginary part of \(g\) gives \(\lvert e^{\ii wg}-1\rvert\le\lvert wg\rvert\). Combining these bounds with the prefactor and contour Jacobian gives
+\[
+ \frac{\alpha}{8wT}\int_0^\infty v^2e^{-av/2}\dd v
+ =\frac{2\alpha}{wR^2a^3}.
+\]
+For \(Y=y_A\), one has \(a\ge13/16\), \(w\ge1\) and \(2\alpha=1\).
+\end{proof}
+
+For example, at \(R=32\) the angle-specific bound is \(9.795\times10^{-4}\) on axis and \(1.027\times10^{-3}\) at \(y_A=1/2\), rounded upward in units of the unlensed reference strain. The disk and central mass together weigh \(513\) reference central masses. These bounds concern the scalar thin-lens integral, whose physical small-angle regime need not persist as \(R\) grows at fixed angular unit.
+
+\paragraph{Identical raw angles.}
+If \(y_B=y_A=1/2\), then \(Y=3/4\). The same estimate with this \(Y\) shows uniform convergence to the point-lens spectrum at \(3/4\) after the appropriate constant time shift. Its modulus differs from that of the reference point lens at \(1/2\). Indeed, after factoring out the common on-axis modulus, the offset-dependent factor has modulus \(\lvert {}_1F_1(\ii w/2;1;\ii wY^2/2)\rvert\). The standard point-lens expression \cite{takahashi} and the Kummer series give \(1-Y^2w^2/4+O(w^3)\) for the complex factor. The squared modulus factors at \(Y=1/2\) and \(3/4\) therefore differ by \(5w^2/32+O(w^3)\), in that order. Their real analyticity on the positive axis rules out equality throughout \([1,3]\). By the reverse triangle inequality, the resulting strictly positive band maximum of their amplitude difference bounds the limiting waveform residual from below for every fitted time shift. Uniform convergence to the offset-\(3/4\) spectrum preserves this obstruction for the expanding disk.

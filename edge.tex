@@ -1,0 +1,48 @@
+\paragraph{Sharp edge rates for the chosen alignment.}
+In Proposition~\ref{prop:disk}, the aligned residual satisfies
+\[
+ \norm{\Delta_R}=
+ \begin{cases}
+ R^{-2}+O(R^{-4}),&y_A=0,\\
+ (2/\sqrt{\pi})R^{-5/2}+O(R^{-3}),&y_A=1/2 .
+ \end{cases}
+\]
+These are band suprema for the specified time alignment.
+
+\begin{proof}
+Write \(y=y_A\). Before angular averaging the exterior phases are
+\(\phi_A(t,\theta)=t/2-\log(t)/2-y\sqrt t\cos\theta+y^2/2\) and
+\(\phi_B=\phi_A+g\). Put \(s=t/T\) and \(f_j(s)=\phi_j(Ts,\theta)/T\).
+On \(s\ge1\), both \(f_j'\) have a common positive lower bound. For
+\(k=2,3,4\), \(\lvert f_j^{(k)}\rvert\le C_k s^{1/2-k}\), uniformly
+in \(R,\theta\). Integrate three times by parts with Abel damping,
+using the reciprocal \(a_j=(\ii w f'_j-\epsilon)^{-1}\).
+Its first three derivatives are uniformly bounded and integrable.
+The third endpoint and the remaining integral are \(O(T^{-3})\) in
+the \(s\)-integral. These bounds allow \(\epsilon\downarrow0\).
+The first two endpoints are \(e^{\ii wT f_j(1)}\) times
+\[
+ -\frac{1}{\ii wT f'_j(1)}
+ -\frac{f''_j(1)}{(\ii wT)^2 f'_j(1)^3}.
+\]
+The first cancels in the difference. The second uses
+\(f''_B(1)-f''_A(1)=\alpha/2\) and the common slope
+\(D=(1-R^{-2}-y\cos\theta/R)/2\). Restoring the radial prefactor gives
+\[
+ \Delta_R=\frac{\alpha}{4\ii wR^2}
+    \left\langle D^{-3}e^{\ii w\phi_A(T,\theta)}\right\rangle_\theta
+       +O(R^{-4}),
+\]
+where the brackets denote normalized angular averaging and the error
+is uniform on the band.
+
+On axis, \(D^{-3}=8+O(R^{-2})\), and \(w=1\) attains the leading
+band maximum. At fixed \(y=1/2\), replace \(D^{-3}\) by \(8\) at
+cost \(O(R^{-3})\) in the residual. The average then contributes
+\(J_0(wyR)\) times a unit phase. The Bessel asymptotic gives a
+leading modulus \(2\alpha\sqrt{2/(\pi y)}\,w^{-3/2}R^{-5/2}
+\lvert\cos(wyR-\pi/4)\rvert\). A cosine extremum occurs within
+\(\pi/(yR)\) of \(w=1\) inside the band for large \(R\), giving
+the matching leading lower bound. Individual frequencies can
+lie at oscillatory zeros.
+\end{proof}

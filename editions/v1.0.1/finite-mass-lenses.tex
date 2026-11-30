@@ -1,0 +1,152 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{booktabs,graphicx,microtype}
+\usepackage{research-paper}
+\hypersetup{pdftitle={Finite mass sheets and distance rescaling in wave-optical gravitational lensing},pdfauthor={Erno Pirinen},pdfsubject={Wave-optical gravitational lensing in scalar thin-lens theory}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\norm}[1]{\lVert#1\rVert_{I}}
+\newcommand{\Real}{\mathbb R}
+\newcommand{\calC}{\mathcal C}
+\begin{document}
+\ResearchTitle{Finite mass sheets and distance rescaling in wave-optical gravitational lensing}{}{Erno Pirinen}{30 November 2026}
+\begin{abstract}
+An ideal mass sheet compensates a rescaling of distance in gravitational-wave lensing. How accurately can a lens of finite mass do the same? In scalar thin-lens theory, we construct a point lens plus a positive circular disk whose full complex strain converges uniformly to the reference strain on a finite frequency band after one shift of emission time. A disk of radius 32 reference Einstein angles and added mass 512 times the central mass hides a 50\% luminosity-distance increase to within $1.03\times10^{-3}$ of the reference unlensed strain on $1\le w\le3$, including at a nonzero source offset. Conversely, imposing a common finite ceiling on the added mass gives a strictly positive band discrepancy over all nonnegative circular additions to the fixed central point lens, even after fitting the source offset and emission time. This conclusion requires an amplitude calibration that excludes exact compensation of the distance factor. With freely fitted amplitude and source offset, the bare point lens matches exactly. The size of the optimal discrepancy at intermediate mass budgets remains open.
+\end{abstract}
+
+\section{Which restriction on a mass sheet matters?}
+
+The mass-sheet transformation leaves image positions and relative magnifications invariant when the source coordinates are scaled with the lens. Finite sheets covering the images and extended cores that approximate a sheet are familiar in geometric optics \cite{schneider,blum}. The global transformation of a wave-optical amplification factor is also known: frequency, overall amplitude and the phase linear in frequency transform together \cite{cremonese,chen,meena}. Choi et al. give the uniform-disk potential and derive rim diffraction for a disk small relative to its source offset in the Born regime \cite[Sec.~2.4 and App.~A.2.1]{choi}. Here the positive disk has fixed convergence, its mass grows, and its radius eventually exceeds the offset; the observable is the full complex strain. Causal lens response functions have dispersion relations that connect their real and imaginary parts \cite{tanaka}.
+
+These results motivate a question about uniformity. Suppose the observable is a complex waveform over an interval bounded away from zero. Can a sequence of physical, nonnegative surface-mass profiles reproduce an ideal-sheet distance rescaling to arbitrarily high accuracy on that interval? We compare two restrictions: finite mass for each individual lens, and one prescribed finite upper bound shared by the entire comparison class. The disk construction locates the error at the outer rim and gives a rate at which it disappears. The converse controls all circular redistributions of a fixed mass, from arbitrarily narrow rings to profiles with mass at arbitrarily large radii. We allow a relative time shift throughout.
+
+\section{Physical normalization and comparison class}
+Fix lens and source redshifts, the shape of the homogeneous expansion history, and the intrinsic reference source waveform. Use the same angular unit $\theta_0$ in both descriptions, equal to the Einstein angle of a reference point lens of physical mass $M_0$. Write $r=|x|$, $y=|\boldsymbol y|$. Our Fourier sign convention and dimensionless amplification are
+\begin{equation}
+ F_{\psi}(z,y)=\frac{z}{2\pi\ii}\int_{\Real^2}
+  \exp\!\left\{\ii z\left[\tfrac12|x-\boldsymbol y|^2-\psi(r)\right]\right\}\dd^2x .
+ \label{eq:fresnel}
+\end{equation}
+We use the boundary value from $\operatorname{Im}z>0$ for the oscillatory integral. In the absence of lensing $F=1$. An additive constant in $\psi$ changes the time origin. Normalize strains by the unlensed A waveform at the same physical frequency.
+
+Model A has $\psi_A(r)=\log r$. Set $H_{0,B}=\lambda H_{0,A}$ with $\lambda=2/3$. All angular-diameter and luminosity distances then scale by $1/\lambda$. The time-delay distance scales the same way, so A is evaluated at $w$ and B at $w/\lambda$; the B unlensed source amplitude is $\lambda$ times A's. In B, take
+\begin{equation}
+ \psi_B(r)=\lambda\log r+U_\mu(r),\qquad
+ U_\mu(r)=\int_1^r \frac{\mu([0,s])}{s}\dd s
+ \label{eq:mu}
+\end{equation}
+Here $\mu$ is a nonnegative finite Borel measure of radial projected mass. This convention allows a central atom, circular rings and unbounded support. Its unit of physical mass is $M_0/\lambda$ in B: $\Sigma_{\rm crit}$ scales by $\lambda$ and the physical area of a fixed angular patch scales by $1/\lambda^2$. The central point has the same physical mass in A and B. A dimensionless budget $\mu([0,\infty))\le K$ therefore permits up to $(K/\lambda)M_0$ in additional matter.
+
+Let $I=[1,3]$, $\norm{h}=\sup_{w\in I}|h(w)|$ and $y_A\in\{0,1/2\}$. With residual amplitude multiplier $c>0$ and relative delay $\tau\in\Real$, our discrepancy is
+\begin{equation}
+ \left\| c\lambda e^{\ii w\tau}F_{\psi_B}(w/\lambda,y_B)-F_{\psi_A}(w,y_A)\right\|_{I}.
+ \label{eq:norm}
+\end{equation}
+We abbreviate the two amplification factors by $F_A$ and $F_B$, suppressing an offset when its value is specified. The nominal calibration is $c=1$. We fit $\tau$ once across the band. The on-axis case gives a useful normalization check; the nonzero reference offset tests whether axial alignment is essential.
+
+\input{disk}
+\input{edge}
+
+\section{A common ceiling on projected mass}
+\begin{theorem}\label{thm:gap}
+Fix any finite $K\ge0$ and a nonempty compact set of positive calibrations $\calC$ with $1/\lambda\notin\calC$. At either stated $y_A$, the infimum of \eqref{eq:norm} over all admissible $\mu$ with mass at most $K$, $c\in\calC$, $\tau\in\Real$ and $0\le y_B<\infty$ is strictly positive.
+\end{theorem}
+The size of this positive number may depend on $K$, $\calC$, $y_A$ and the band. The theorem allows the mass profile, the delay, the offset and the calibration to change simultaneously along an approximating sequence. Two possibilities for the offset require different arguments.
+\input{compact}
+
+\subsection{Offsets escaping to infinity}
+Consider the remaining subsequence $y_n\to\infty$, passing if necessary to $c_n\to c\in\calC$. Write $M=\lambda+K$. Set the zero of each potential at $y_n$ and absorb the resulting phase into its fitted delay \emph{before} taking a limit of delays. The residual delay is $d_n=\tau_n-\psi_n(y_n)/\lambda$. Translate coordinates to the source, $u=x-y_ne_1$, and write
+\[
+ T_n(u)=\tfrac12|u|^2-
+ [\psi_n(|u+y_ne_1|)-\psi_n(y_n)].
+\]
+For fixed $u$, the bracket tends to zero, since its absolute value is bounded by $M|\log(|u+y_ne_1|/y_n)|$ once both radii are positive. For a uniform lower bound, monotonicity gives a nonpositive bracket inside $r=y_n$; outside it the bracket is at most $M\log(1+|u|)$ for $y_n\ge1$. Hence $T_n(u)\ge|u|^2/4-C_M$. This estimate covers a ring placed as far out as the moving source.
+
+Test the response against $\chi\in C_c^\infty((1,3))$, and define the rapidly decaying transform $q(s)=\int w\chi(w)e^{\ii ws}\dd w$. The physical B response with an added positive delay $d$ pairs with $\chi$ as
+\begin{equation}
+ \frac{1}{2\pi\ii}\int_{\Real^2}q(T_n(u)/\lambda+d)\dd^2u .
+ \label{eq:pair}
+\end{equation}
+For example, first insert a spatial Gaussian damping factor in \eqref{eq:fresnel}. Fubini's theorem gives the damped version of \eqref{eq:pair}. The quadratic lower bound and rapid decay supply an integrable majorant for removing the damping uniformly for $d\ge0$. The same pairing is obtained from $z=w+\ii\eta$ as $\eta\downarrow0$: $e^{-\eta T_n/\lambda}$ is bounded for $0<\eta\le1$ and the transforms of $(w+\ii\eta)\chi(w)$ have uniform rapid decay. For each fixed $n$, Section~\ref{sec:bounded-offsets} gives continuity of the response up to the compact real band. Multiplication by the fixed gauge phase preserves this boundary limit. Thus the argument controls the physical boundary response when paired with smooth tests; pointwise estimates at large $y_n$ are unnecessary.
+
+For bounded $d_n\to d$ of either sign the same majorant holds after a fixed shift of its argument. Dominated convergence gives the free response $\lambda e^{\ii wd}$. For $d_n\to+\infty$ the pairing tends to zero. An approximation tending to zero in band sup norm must also tend to zero against every such test. A relative delay tending to $+\infty$ would therefore force A to vanish on the band. For a relative delay tending to $-\infty$, move the positive delay to A on the real axis, preserving the norm. Its pairing tends to zero by the Riemann--Lebesgue lemma while the undelayed B tends to $c\lambda$. Finally, a finite limiting relative delay would force $F_{\psi_A}(w,y_A)=c\lambda e^{\ii wd}$ on the band. Reflection across its interior and the transparent imaginary-frequency limit give $1=c\lambda$, which the calibration hypothesis excludes. This finishes the proof of Theorem~\ref{thm:gap}.
+
+\subsection{The amplitude exception is exact}
+If a completely free amplitude and a fitted source offset are available, put $\mu=0$ and change variables $x=\sqrt\lambda\,u$ in \eqref{eq:fresnel}. In the gauge \eqref{eq:mu},
+\[
+ F_{\lambda\log r}(w/\lambda,y_B)
+ =e^{-\ii w\log(\lambda)/2}
+ F_{\log r}(w,y_B/\sqrt\lambda).
+\]
+The choices $y_B=\sqrt\lambda\,y_A$, $\tau=\tfrac12\log\lambda$ and $c=1/\lambda$ yield equality at every frequency. Thus if $1/\lambda\in\calC$ the infimum is zero for \emph{every} ceiling. This source-coordinate scaling differs from the mass-sheet partner $y_B=\lambda y_A$. For an independently fixed offset elsewhere, this example does not decide the critical-calibration case.
+
+\section{What the bounds look like in strain units}
+All entries below use the amplitude of the \emph{unlensed} A source as one unit. The small-budget and $K=100$ examples fix the source on axis in both models and fix $c=1$. The theorem with fitted offset gives a qualitative lower bound. The explicit disk is an upper bound in either comparison that admits its stated geometry.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Added mass in units of $M_0$ & Geometry & Certified discrepancy\\\midrule
+$\le 0.015$ & on axis, $w=3$ & $>0.3262$ for every profile and delay\\
+$150$ & on axis, $1\le w\le3$ & $<0.00337$ for one disk\\
+$512$ & matched offsets, $1\le w\le3$ & $<0.00103$ for one disk\\
+\bottomrule\end{tabular}
+\end{center}
+For the last row set $R=32$ in the radius-dependent bound of Proposition~\ref{prop:disk}. The middle row uses $R^2=300$ and the on-axis upper bound $1/[R^2(1-1/R^2)^3]$. Neither construction optimizes the mass profile.
+
+For completeness we give the certificate for the first row. Use $t=r^2/2$, $\nu=w/\lambda$, a splitting point $T=3$, $\bar m=\lambda+K$, $g=\bar m/(2T)$ and $b=\lambda/(2T)$. The added potential relative to the bare B lens is bounded by $(K/2)|\log(2t)|$. Bounding the change of its exponential on $0<t<T$ gives $I_0$. The phase change in the exterior leading endpoint of unit amplitude gives $E_0$. For the exterior with enclosed total mass $m(r)$, the function $m(\sqrt{2t})/(2t)$ is bounded by $g$ and has variation at most $\bar m/T$ for $t\ge T$. Applying the compensated exterior formula to this lens and the bare point gives the remainder $U_0$. Explicitly,
+\begin{align*}
+ I_0&=\frac{w^2K}{2\lambda}\big[T\log(2T)-T+1\big],
+ &E_0&=\frac{wK}{2}\log(2T),\\
+ U_0&=\lambda\left\{\frac{g}{1-g}+
+ \frac{\bar m/T}{(1-g)^2}+\frac{2b}{1-b}\right\}.
+\end{align*}
+The two terms involving $g$ bound the change in the endpoint prefactor and its total variation. The last term bounds the corresponding two contributions from the bare lens, whose inverse phase derivative decreases to one. With $w=3$ and $K=1/100$, the on-axis point formula $|F_A(w,0)|^2=\pi w/(1-e^{-\pi w})$ \cite{takahashi} gives
+\[
+ (1-\lambda)|F_A(3,0)|-I_0-E_0-U_0>0.3262 .
+\]
+The first term is $1.023368$ in these units. It includes the point lens's magnification. The fraction $1-\lambda=1/3$ instead describes the decrease in the \emph{unlensed} source amplitude. The numerical lower bound uses monotonicity in $K$ over the stated small-budget interval and is independent of the delay.
+
+The most centrally concentrated profile need not maximize amplification on the real frequency axis. For example, at $w=3$ with $K=1$ an added atomic ring at radius one gives $1.2184$ times the magnitude of the equal-total-mass point lens on axis. This value at one specified radius and frequency is reproduced by the supplemental script. A second example takes a unit-convergence disk of radius ten, $K=100$, on axis at $w=1$. Put $m=100+\lambda$, $\nu=1/\lambda$ and split the radial integral at $R=10$ and $L^2=m+\sqrt m$. Because the quadratic phase cancels inside the disk, its interior contribution has magnitude $\nu R^2/\sqrt{4+(\nu\lambda)^2}=150/\sqrt5$. The annular contribution is bounded by $\nu(L^2-R^2)/2$. Beyond $L$ the inverse radial phase derivative in $t=r^2/2$ decreases from $1+\sqrt m$ to one. Its endpoint and variation bound the last contribution by $1+2\sqrt m$. Together these give $|F_{\rm disk}|>37.9$, while the point formula gives $|F_{\rm point}|<21.8$. Multiplying both by the same physical strain factor preserves the comparison. This focusing disk differs from the convergence-$1/3$ disk used in Proposition~\ref{prop:disk}.
+
+\input{units}
+
+\section{Interpretation and limitations}
+The difference between the two results lies in the order of approximation and mass restriction. In the disk sequence the outer edge recedes and the added mass grows quadratically. A common mass ceiling precludes arbitrary approximation to the calibrated waveform, including by singular rings or matter pushed out to infinity. The proof of positivity compares analytic responses at vanishing imaginary frequency after compactness on the real band. It gives no instrument-independent noise margin. The best lower bound of useful size at intermediate budgets remains an open problem.
+
+A fitted source inclination or intrinsic amplitude can affect the normalization. In the frequency-independent magnification limit, strain gives the apparent distance $D_{\rm lum}/\sqrt{|\mu_{\rm mag}|}$; an independently known amplitude or distance constraint is an additional input. The exact bare-point identity specifies what fails when the overall amplitude freedom includes $1/\lambda$ in this model. Allowing a fitted offset resolves one geometrical restriction; the lens remains circular, in a single plane, with a fixed central point component. Ellipticity, external shear, additional planes, detector noise, discrete sampling, event rates and marginalization over binary parameters require separate analyses.
+
+\paragraph{Reproducibility.}
+The accompanying source archive contains this paper and a stand-alone numerical supplement. It checks explicit on-axis and off-axis bounds, limiting off-axis point magnitudes, the free-amplitude identity, and numerical ring controls. The continuum statements are proved analytically above.
+
+
+\newpage
+\ResearchDisclosure
+AI systems performed the mathematical derivations, computations and drafting. Erno Pirinen directed the research and is responsible for the manuscript. OpenAI Codex (GPT-6.2 Astra) integrated the proofs and drafted the paper. Anthropic Claude Opus~5.5 checked the escaping-offset argument and physical normalization. Anthropic Claude Fable~5.2 proposed checks on offset, calibration and scope. Gemini~4 Neon independently derived the off-axis conclusion and checked numerical results. This edition has not undergone external peer review.
+
+\pdfbookmark[1]{References}{bibliography}
+\begin{thebibliography}{9}\small
+\bibitem{schneider} P. Schneider and D. Sluse,
+\emph{Mass-sheet degeneracy, power-law models and external convergence: Impact on the determination of the Hubble constant from gravitational lensing},
+\href{https://doi.org/10.1051/0004-6361/201321882}{Astron. Astrophys. 559, A37 (2013)}.
+\bibitem{blum} K. Blum, E. Castorina and M. Simonovi\'c,
+\emph{Could quasar lensing time delays hint to a core component in halos, instead of $H_0$ tension?},
+\href{https://arxiv.org/abs/2001.07182}{arXiv:2001.07182 (2020)}.
+\bibitem{cremonese} P. Cremonese, J. M. Ezquiaga and V. Salzano,
+\emph{Breaking the mass-sheet degeneracy with gravitational wave interference in lensed events},
+\href{https://arxiv.org/abs/2104.07055}{arXiv:2104.07055 (2021)}.
+\bibitem{chen} A. Chen, P. Cremonese, J. M. Ezquiaga and D. Keitel,
+\emph{Invariance transformations in wave-optics lensing: implications for gravitational-wave astrophysics and cosmology}, 
+\href{https://arxiv.org/abs/2408.03856}{arXiv:2408.03856 (2024)}.
+\bibitem{meena} A. K. Meena,
+\emph{Which gravitational lensing degeneracies are broken in wave-optics?},
+\href{https://arxiv.org/abs/2409.00145}{arXiv:2409.00145 (2024)}.
+\bibitem{choi} H. G. Choi, S. Jung and V. Takhistov, \emph{Gravitational Wave Diffractive Images Reveal the Structure of Astrophysical Objects},
+\href{https://arxiv.org/abs/2610.31441}{arXiv:2610.31441 (2026)}, Appendix A.
+\bibitem{tanaka} S. Tanaka and T. Suyama,
+\emph{Kramers-Kronig relation in gravitational lensing},
+\href{https://arxiv.org/abs/2303.05650}{arXiv:2303.05650 (2023)}.
+\bibitem{takahashi} R. Takahashi and T. Nakamura,
+\emph{Wave effects in gravitational lensing of gravitational waves from chirping binaries},
+\href{https://arxiv.org/abs/astro-ph/0305055}{Astrophys. J. 595, 1039 (2003)}.
+\end{thebibliography}
+\end{document}
