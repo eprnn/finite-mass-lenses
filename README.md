@@ -5,7 +5,7 @@
 
 [Current PDF](finite-mass-lenses.pdf) · [Editable source](editions/v1.0.1/finite-mass-lenses.tex) · [Reproduction guide](editions/v1.0.1/README.md)
 
-[GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2) · [Earlier edition](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0)
+[GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2) · [Earlier edition](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24696019)
 <!-- manuscript-edition:end -->
 
 Research preprint by Erno Pirinen, dated 30 November 2026. It studies finite-mass redistributions, distance rescaling, and complex waveform comparisons within scalar thin-lens theory.
