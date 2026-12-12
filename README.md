@@ -6,7 +6,7 @@ This preprint updates the layout, AI contributions and verification statement. I
 
 **Finite mass sheets and distance rescaling in wave-optical gravitational lensing** · v1.0.2
 
-[PDF](editions/v1.0.2/finite-mass-lenses.pdf) · [Source](editions/v1.0.2/paper-source.zip) · [Changes](editions/v1.0.2/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.2) · [Paper page](https://ernopirinen.com/research/finite-mass-lenses/)
+[PDF](editions/v1.0.2/finite-mass-lenses.pdf) · [Source](editions/v1.0.2/paper-source.zip) · [Changes](editions/v1.0.2/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.2) · [Paper page](https://ernopirinen.com/research/finite-mass-lenses/) · [Zenodo](https://doi.org/10.5281/zenodo.25127677)
 
 ## Research and earlier materials
 
